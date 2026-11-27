@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whose Photo Is This? — we investigate your old photo</title>
+<meta name="description" content="Send an old photo that gives you chills. We investigate it and turn what we find into a one-minute film.">
+<meta property="og:title" content="Whose Photo Is This?">
+<meta property="og:description" content="Send an old photo. We'll investigate — and turn the answer into a one-minute film.">
+<meta property="og:image" content="assets/pilot_41.6.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="lang"><a href="index.html" aria-current="page">EN</a><a href="ru.html">RU</a></nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="kicker">Whose photo is this?</div>
+    <h1>Got an old photo that gives you chills?</h1>
+    <p class="lead">Send it in. We'll investigate — and turn what we find into a one-minute film.</p>
+    <a class="btn" href="#order">Send your photo</a>
+    <div class="price">$15 per film · English or Russian narration</div>
+  </div>
+  <figure class="hero-photo">
+    <span class="pin"></span>
+    <div class="print"><img src="assets/pilot_41.6.jpg" alt="Mary Lincoln's 1872 portrait with a pale figure behind her"></div>
+    <span class="stamp">CASE #1</span>
+  </figure>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2>What a case looks like</h2>
+    <p class="sub">Every photo goes on our evidence desk. Case #1: the «ghost» of Abraham Lincoln.</p>
+    <div class="cards">
+      <figure class="card"><img src="assets/pilot_4.2.jpg" alt="Two hands circled in red on Mary Lincoln's shoulders"><h3>The clue</h3><p>Mary Lincoln, 1872. Two hands rest on her shoulders.</p></figure>
+      <figure class="card"><img src="assets/pilot_41.6.jpg" alt="The developed print with the ghost figure"><h3>The method</h3><p>How a second glass negative could put a «ghost» into the print.</p></figure>
+      <figure class="card"><img src="assets/pilot_46.8.jpg" alt="A newspaper page stamped ACQUITTED"><h3>The verdict</h3><p>What the court decided — and what was never proven.</p></figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Three steps. You pay only after we tell you what can be found.</p>
+    <ol class="steps">
+      <li><h3>Send the photo</h3><p>A scan or a phone shot, plus anything you know: where it was found, names, dates, family stories.</p></li>
+      <li><h3>We reply first</h3><p>Within 24 hours we tell you what can be checked and what can't. You pay only if you want the film.</p></li>
+      <li><h3>You get the film</h3><p>About a minute, vertical, made for your phone. Narration in English or Russian.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <div class="promise">
+      <h2>What we promise</h2>
+      <ul>
+        <li>On screen you always see what is proven and what is only a guess.</li>
+        <li>We work only with what can be checked: the photo itself, public archives and what you tell us.</li>
+        <li>Your photo is used only for your film. It appears on our channel only with your yes.</li>
+        <li>We can't always tell who is in a photo. If the trail goes cold, we say so before you pay.</li>
+        <li>No AI-generated images. Every reconstruction is labelled as one.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap atlas">
+    <div>
+      <div class="kicker">Also</div>
+      <h2>An old map or document? The Living Atlas</h2>
+      <p class="sub">The route draws itself across the page, the figures stand up from the paper, the numbers add up. Sample: Mansa Musa on the Catalan Atlas of 1375.</p>
+      <div class="price">from $15 per film</div>
+    </div>
+    <div class="pair">
+      <img src="assets/atlas_6.2.jpg" alt="Mansa Musa holding a gold coin on the Catalan Atlas">
+      <img src="assets/atlas_25.0.jpg" alt="A Cairo card with gold coins on the map">
+    </div>
+  </section>
+
+  <section class="wrap order" id="order">
+    <h2>Send your photo</h2>
+    <p>Fastest: open our Telegram bot — it takes your photo and story in a minute. Or use the form below.</p>
+    <div class="btns"><a class="btn" href="https://t.me/WhosePhotoBot?start=site">Order in Telegram</a></div>
+    <form id="order-form" class="order-form" data-endpoint="https://script.google.com/macros/s/AKfycbxpRZLn7RBxbVciniLCGP2Ov2fWcwGUaIMBU9EdSwqRAp2Iq4bXz8We_QDzlchMsHqg/exec">
+      <label>Photo (up to 5)<input type="file" name="photos" accept="image/*" multiple required></label>
+      <label>What do you know about it?<textarea name="story" rows="5" placeholder="Where it was found, names, dates, family stories"></textarea></label>
+      <label>How can we reach you?<input type="text" name="contact" required placeholder="@telegram or email"></label>
+      <label>Narration<select name="film"><option value="en">English</option><option value="ru">Russian</option></select></label>
+      <label class="check"><input type="checkbox" name="publish"> You may show my film on your channel</label>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send the case</button>
+      <p class="form-status" role="status"></p>
+    </form>
+    <p>We reply within 24 hours with what can be checked and the price. Payment details come with that reply; you pay only if you want the film.</p>
+  </section>
+</main>
+
+<footer class="wrap">Whose Photo Is This? · animated photo investigations</footer>
+<script src="form.js"></script>
+</body>
+</html>

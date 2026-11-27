@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чьё это фото? — расследуем ваше старое фото</title>
+<meta name="description" content="Пришлите старое фото, от которого не по себе. Мы разберём его и превратим найденное в фильм на минуту.">
+<meta property="og:title" content="Чьё это фото?">
+<meta property="og:description" content="Пришлите старое фото — разберём и превратим ответ в фильм на минуту.">
+<meta property="og:image" content="assets/pilot_41.6.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="lang"><a href="index.html">EN</a><a href="ru.html" aria-current="page">RU</a></nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="kicker">Чьё это фото?</div>
+    <h1>Есть старое фото, от которого не по себе?</h1>
+    <p class="lead">Пришлите — разберём. И превратим то, что найдём, в фильм на одну минуту.</p>
+    <a class="btn" href="#order">Прислать фото</a>
+    <div class="price">$15 за фильм · озвучка на русском или английском</div>
+  </div>
+  <figure class="hero-photo">
+    <span class="pin"></span>
+    <div class="print"><img src="assets/pilot_41.6.jpg" alt="Портрет Мэри Линкольн 1872 года с бледной фигурой за спиной"></div>
+    <span class="stamp">ДЕЛО №1</span>
+  </figure>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2>Как выглядит расследование</h2>
+    <p class="sub">Каждое фото ложится на наш стол улик. Дело №1: «призрак» Авраама Линкольна.</p>
+    <div class="cards">
+      <figure class="card"><img src="assets/pilot_4.2.jpg" alt="Две руки на плечах Мэри Линкольн, обведённые красным"><h3>Улика</h3><p>Мэри Линкольн, 1872 год. На её плечах лежат чьи-то руки.</p></figure>
+      <figure class="card"><img src="assets/pilot_41.6.jpg" alt="Проявленный отпечаток с фигурой призрака"><h3>Метод</h3><p>Как второй стеклянный негатив мог вписать «призрака» в отпечаток.</p></figure>
+      <figure class="card"><img src="assets/pilot_46.8.jpg" alt="Газетная страница со штампом «оправдан»"><h3>Вердикт</h3><p>Что решил суд — и что так и не доказали.</p></figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Как это работает</h2>
+    <p class="sub">Три шага. Платите, только когда мы скажем, что удастся найти.</p>
+    <ol class="steps">
+      <li><h3>Пришлите фото</h3><p>Скан или снимок на телефон и всё, что знаете: где нашли, имена, даты, семейные истории.</p></li>
+      <li><h3>Сначала ответим мы</h3><p>За сутки скажем, что можно проверить, а что нет. Платите, только если хотите фильм.</p></li>
+      <li><h3>Получите фильм</h3><p>Около минуты, вертикальный, удобно смотреть с телефона. Озвучка на русском или английском.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <div class="promise">
+      <h2>Что мы обещаем</h2>
+      <ul>
+        <li>На экране всегда видно, что доказано, а что только догадка.</li>
+        <li>Опираемся только на проверяемое: само фото, открытые архивы и ваш рассказ.</li>
+        <li>Фото нужно только для вашего фильма. На канале оно появится только с вашего согласия.</li>
+        <li>Не всегда удаётся узнать, кто на снимке. Если след оборвался, скажем об этом до оплаты.</li>
+        <li>Никаких картинок, сгенерированных ИИ. Каждая реконструкция подписана как реконструкция.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap atlas">
+    <div>
+      <div class="kicker">Ещё</div>
+      <h2>Старая карта или документ? Оживший атлас</h2>
+      <p class="sub">Маршрут сам прорисовывается по листу, фигуры встают с бумаги, цифры складываются. Пример: Манса Муса на Каталанском атласе 1375 года.</p>
+      <div class="price">от $15 за фильм</div>
+    </div>
+    <div class="pair">
+      <img src="assets/atlas_6.2.jpg" alt="Манса Муса с золотой монетой на Каталанском атласе">
+      <img src="assets/atlas_25.0.jpg" alt="Карточка Каира с золотыми монетами на карте">
+    </div>
+  </section>
+
+  <section class="wrap order" id="order">
+    <h2>Пришлите фото</h2>
+    <p>Быстрее всего — через нашего Telegram-бота: он примет фото и рассказ за минуту. Или заполните форму ниже.</p>
+    <div class="btns"><a class="btn" href="https://t.me/WhosePhotoBot?start=site">Заказать в Telegram</a></div>
+    <form id="order-form" class="order-form" data-endpoint="https://script.google.com/macros/s/AKfycbxpRZLn7RBxbVciniLCGP2Ov2fWcwGUaIMBU9EdSwqRAp2Iq4bXz8We_QDzlchMsHqg/exec">
+      <label>Фото (до 5)<input type="file" name="photos" accept="image/*" multiple required></label>
+      <label>Что вы о нём знаете?<textarea name="story" rows="5" placeholder="Где нашли, имена, даты, семейные истории"></textarea></label>
+      <label>Как с вами связаться?<input type="text" name="contact" required placeholder="@telegram или почта"></label>
+      <label>Озвучка<select name="film"><option value="ru">Русский</option><option value="en">Английский</option></select></label>
+      <label class="check"><input type="checkbox" name="publish"> Можно показать мой фильм на вашем канале</label>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить дело</button>
+      <p class="form-status" role="status"></p>
+    </form>
+    <p>Ответим в течение суток: что можно проверить и сколько стоит. Реквизиты для оплаты придут с этим ответом; платите, только если захотите фильм.</p>
+  </section>
+</main>
+
+<footer class="wrap">Чьё это фото? · анимированные расследования старых фото</footer>
+<script src="form.js"></script>
+</body>
+</html>
